@@ -1,0 +1,121 @@
+EmployeeID,Age,Department,YearsAtCompany,MonthlyIncome,PerformanceRating,EducationLevel,Overtime
+E001,29,Finance,5,8131,3,Bachelor,No
+E002,23,Finance,8,7695,1,Bachelor,No
+E003,39,Marketing,14,4662,4,High School,Yes
+E004,37,Finance,7,6640,1,PhD,No
+E005,36,Marketing,2,6502,5,PhD,Yes
+E006,30,HR,14,4557,5,Master,No
+E007,28,Marketing,17,2916,2,PhD,No
+E008,56,Sales,3,3256,3,PhD,No
+E009,27,Sales,1,7696,4,High School,No
+E010,59,Marketing,20,5969,1,Bachelor,No
+E011,49,HR,17,4766,3,PhD,Yes
+E012,24,HR,0,2861,5,PhD,Yes
+E013,23,Sales,2,2529,3,High School,Yes
+E014,27,HR,7,5232,1,PhD,Yes
+E015,35,Finance,5,8817,3,PhD,No
+E016,36,IT,13,3571,5,High School,No
+E017,54,Finance,15,7719,3,Master,Yes
+E018,60,Sales,15,4645,4,Master,No
+E019,23,HR,6,3823,3,PhD,No
+E020,57,Marketing,12,8572,4,PhD,No
+E021,34,IT,1,6119,3,Bachelor,Yes
+E022,56,Marketing,5,7019,5,PhD,Yes
+E023,48,Sales,12,8280,2,Bachelor,No
+E024,36,HR,0,6003,2,Master,Yes
+E025,50,Marketing,12,7094,4,PhD,No
+E026,59,Marketing,8,2579,4,PhD,Yes
+E027,39,IT,14,3416,2,High School,No
+E028,22,IT,9,3116,5,PhD,No
+E029,32,HR,13,8160,5,Master,No
+E030,49,IT,17,3721,3,PhD,No
+E031,43,Marketing,15,6969,4,Bachelor,No
+E032,39,Marketing,4,2795,5,PhD,No
+E033,31,Sales,6,5524,1,Bachelor,No
+E034,35,Marketing,9,7271,3,High School,No
+E035,43,HR,6,7026,3,PhD,No
+E036,28,Finance,1,3713,2,High School,No
+E037,27,Sales,18,6020,4,High School,No
+E038,46,Sales,17,3544,5,PhD,Yes
+E039,28,HR,1,2842,5,Bachelor,Yes
+E040,44,HR,10,5025,3,PhD,Yes
+E041,44,IT,1,5487,4,Bachelor,No
+E042,60,Sales,1,2826,4,High School,Yes
+E043,38,IT,18,5431,4,Master,Yes
+E044,24,Marketing,15,4220,2,PhD,Yes
+E045,51,Sales,16,8087,5,Master,Yes
+E046,56,Sales,16,4544,4,Bachelor,No
+E047,29,Finance,5,7963,2,PhD,No
+E048,46,Sales,1,3342,1,Master,No
+E049,27,Marketing,16,5397,3,Master,Yes
+E050,57,IT,2,8890,5,PhD,Yes
+E051,40,IT,5,7086,5,Master,No
+E052,45,Finance,2,5829,3,PhD,Yes
+E053,58,Marketing,19,7584,1,Master,No
+E054,34,IT,2,8639,2,High School,Yes
+E055,26,HR,7,3766,3,PhD,No
+E056,24,Marketing,12,4439,2,High School,Yes
+E057,36,Marketing,3,3831,2,High School,Yes
+E058,40,Finance,18,3950,2,Master,No
+E059,27,IT,7,5877,1,Bachelor,Yes
+E060,36,Marketing,18,2703,1,High School,Yes
+E061,28,IT,19,3969,2,High School,No
+E062,46,HR,1,8533,4,High School,Yes
+E063,39,Finance,19,5221,5,Bachelor,No
+E064,51,HR,2,8909,1,Bachelor,Yes
+E065,45,Finance,13,5872,4,High School,Yes
+E066,32,Marketing,18,7987,4,Bachelor,No
+E067,45,Finance,18,8521,5,Bachelor,No
+E068,44,Sales,16,4532,2,Bachelor,No
+E069,35,IT,10,4685,4,PhD,No
+E070,39,IT,8,3804,4,High School,No
+E071,26,Sales,6,8950,4,Bachelor,Yes
+E072,60,HR,10,8244,2,PhD,Yes
+E073,32,Sales,7,3385,2,Master,No
+E074,56,Marketing,8,5633,1,Master,No
+E075,37,Marketing,12,2817,1,Bachelor,Yes
+E076,32,IT,4,6355,4,High School,Yes
+E077,51,Marketing,20,4322,2,Bachelor,No
+E078,46,IT,9,4134,2,Master,No
+E079,39,Sales,14,6270,5,High School,Yes
+E080,57,Sales,10,5364,4,High School,Yes
+E081,36,Sales,2,5000,1,Master,Yes
+E082,42,IT,0,4364,5,PhD,Yes
+E083,25,Sales,14,4326,2,PhD,No
+E084,36,Sales,19,2693,1,Bachelor,Yes
+E085,24,HR,18,7906,4,High School,Yes
+E086,42,Sales,3,4082,2,Bachelor,Yes
+E087,47,Marketing,2,5764,4,High School,No
+E088,39,IT,17,5189,5,Master,Yes
+E089,26,HR,6,4782,5,High School,No
+E090,35,Finance,16,3068,5,High School,No
+E091,58,IT,8,8835,3,Master,No
+E092,42,Marketing,4,4786,4,PhD,No
+E093,35,IT,11,5376,5,Master,No
+E094,53,Marketing,2,7755,5,High School,No
+E095,47,Marketing,7,6673,4,Master,Yes
+E096,51,Finance,11,5774,5,High School,Yes
+E097,31,IT,9,8066,4,PhD,Yes
+E098,38,Finance,5,6892,2,PhD,Yes
+E099,30,Finance,14,5212,4,High School,No
+E100,37,IT,17,2726,4,PhD,Yes
+E101,57,Sales,9,3444,3,Master,Yes
+E102,56,Sales,19,4639,2,PhD,Yes
+E103,38,Finance,20,3962,3,Bachelor,Yes
+E104,59,HR,16,7256,5,PhD,Yes
+E105,49,Finance,0,4674,4,Bachelor,Yes
+E106,59,Finance,17,2813,2,Master,Yes
+E107,47,Finance,9,3388,3,PhD,No
+E108,45,Sales,3,7387,4,PhD,No
+E109,36,Sales,4,6059,1,PhD,No
+E110,30,Sales,8,5331,3,Master,No
+E111,54,Finance,3,8468,2,Master,Yes
+E112,53,HR,3,8942,3,Bachelor,Yes
+E113,27,Sales,17,5069,3,High School,No
+E114,25,IT,4,6074,3,Master,No
+E115,29,IT,8,7466,5,PhD,No
+E116,31,IT,9,6689,1,Bachelor,Yes
+E117,32,Marketing,19,3447,2,PhD,Yes
+E118,49,Finance,6,5655,2,PhD,No
+E119,60,IT,10,7223,2,Master,Yes
+E120,26,Finance,6,4057,4,High School,No
